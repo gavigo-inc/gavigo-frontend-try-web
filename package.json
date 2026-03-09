@@ -1,0 +1,16 @@
+{
+  "name": "gavigo-frontend-try-web",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "echo lint later",
+    "typecheck": "echo typecheck later"
+  },
+  "dependencies": {
+    "next": "^15.0.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  }
+}
